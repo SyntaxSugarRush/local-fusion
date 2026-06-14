@@ -1,0 +1,7 @@
+name: fusion
+version: 1.0.0
+description: "Multi-model deliberation engine — runs prompts through multiple LLMs in parallel, analyzes outputs with a judge model, and synthesizes the best combined response. Inspired by OpenRouter Fusion."
+author: Sprite
+kind: standalone
+provides_tools:
+  - fusion
